@@ -1,3 +1,4 @@
 Welcome to the SYS-265 wiki!
 * [[Lab 00 - Routing and Windows]]
 * [[Lab 01 - DHCP]]
+* [[Lab 02 - Network Management]]
