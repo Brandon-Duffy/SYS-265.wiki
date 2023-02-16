@@ -4,3 +4,4 @@ Welcome to the SYS-265 wiki!
 * [[Lab 02 - Network Management]]
 * [[Lab - Docker Lab]]
 * [[Project - Docker]]
+* [[tech-journal-script]]
