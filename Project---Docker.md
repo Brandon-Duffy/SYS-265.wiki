@@ -16,5 +16,6 @@ Create a .yml file with the 'touch' command and edit the new file with the docke
 Had to set my IP to match the network configuration of Joyce, chose 192.168.7.72, and had to change the /etc/hosts file to include my new IP change and hostname change. This one was a fairly simple .yaml file, this is all that is needed:
 
 ![Configuration File](https://drive.google.com/file/d/1Yqv46j7PgraCd4V5DPwqYCqi-nfr8nRU/view?usp=share_link)
+![dd1](https://user-images.githubusercontent.com/97912287/219248596-f44bd3dd-7a22-49a5-8453-fe1542b07c8e.PNG)
 
 
