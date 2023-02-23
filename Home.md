@@ -5,3 +5,4 @@ Welcome to the SYS-265 wiki!
 * [[Lab - Docker Lab]]
 * [[Project - Docker]]
 * [[tech-journal-script]]
+* [Automation with Ansible]]
