@@ -6,3 +6,5 @@ Welcome to the SYS-265 wiki!
 * [[Project - Docker]]
 * [[tech-journal-script]]
 * [[Automation with Ansible]]
+* [[DFS Lab]]
+
