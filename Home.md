@@ -7,4 +7,4 @@ Welcome to the SYS-265 wiki!
 * [[tech-journal-script]]
 * [[Automation with Ansible]]
 * [[DFS Lab]]
-
+* [[AD-GPO]]
