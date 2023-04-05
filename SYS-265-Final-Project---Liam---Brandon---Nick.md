@@ -1,14 +1,14 @@
-| Column 1                                                            | Column 2    | Column 3  |
-| --------                                                            | --------    | --------  |
-| [fw1](https://github.com/Brandon-Duffy/SYS-265/wiki/fw-kitten)      | 172.16.1.1  | firewall  |
+| Column 1                                                            | Column 2    | Column 3                           |
+| --------                                                            | --------    | --------                           |
+| [fw1](https://github.com/Brandon-Duffy/SYS-265/wiki/fw-kitten)      | 172.16.1.1  | firewall                           |
 | [dc1](https://github.com/Brandon-Duffy/SYS-265/wiki/dc1-kitten)     | 172.16.1.100  | Server Core Domain Controller 1  |
 | [dc2](https://github.com/Brandon-Duffy/SYS-265/wiki/dc2-kitten)     | 172.16.1.101  | Server Core Domain Controller 2  |
-| [dfs1](https://github.com/Brandon-Duffy/SYS-265/wiki/dfs1-kitten)   | 172.16.1.x  | Server Core File Server 1  |
-| [dfs2]                                                             | 172.16.1.x  | Server Core File Server 2  |
-| [dhcp1]                                                             | 172.16.1.x  | Centos 7 DHCP  |
-| [dhcp2]                                                             | 172.16.1.x  | Centos 7 DHCP  |
-| [wks1]                                                             | 172.16.1.x  | Centos 7 DHCP Services 1 |
-| [wks2]                                                             | 172.16.1.x  | Centos 7 DHCP Services 2 |
-| [mgmt1]                                                            | 172.16.1.x | Server GUI Domain Administration 1 |
-| [mgmt2]                                                            | 172.16.1.x | Server GUI Domain Administration 2 |
-| [util]                                                            | 172.16.1.x | Centos 7 Application Service |
+| [dfs1](https://github.com/Brandon-Duffy/SYS-265/wiki/dfs1-kitten)   | 172.16.1.x  | Server Core File Server 1          |
+| [dfs2]                                                              | 172.16.1.x  | Server Core File Server 2          |
+| [dhcp1]                                                             | 172.16.1.x  | Centos 7 DHCP                      |
+| [dhcp2]                                                             | 172.16.1.x  | Centos 7 DHCP                      |
+| [wks1]                                                              | 172.16.1.x  | Centos 7 DHCP Services 1           |
+| [wks2]                                                              | 172.16.1.x  | Centos 7 DHCP Services 2           |
+| [mgmt1]                                                             | 172.16.1.x  | Server GUI Domain Administration 1 |
+| [mgmt2]                                                             | 172.16.1.x  | Server GUI Domain Administration 2 |
+| [util]                                                              | 172.16.1.x  | Centos 7 Application Service       |
