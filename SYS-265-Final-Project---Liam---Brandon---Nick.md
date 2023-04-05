@@ -1,3 +1,3 @@
 | VM Name        | LAN IP                  | Description         | Verification Status | Comments |
 | -------------- | ----------------------- | ------------------- | ------------------- | -------- |
-| REQ-001        | Example requirement     | Test, Inspection    | Not Verified        |          |
+| fw1            |  172.16.1.2             | PfSense Firewall    | Not Verified        |          |
