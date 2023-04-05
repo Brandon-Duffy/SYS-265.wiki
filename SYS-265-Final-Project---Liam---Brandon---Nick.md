@@ -16,4 +16,4 @@
 
 **RTVM**
 
-* [RTVM](https://github.com/Brandon-Duffy/SYS-265/wiki/rvtm-kitten)
+[RTVM](https://github.com/Brandon-Duffy/SYS-265/wiki/rvtm-kitten)
