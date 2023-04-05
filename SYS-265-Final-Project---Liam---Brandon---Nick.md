@@ -12,4 +12,3 @@
 | [mgmt1](https://github.com/Brandon-Duffy/SYS-265/wiki/mgmt1-kitten) | 172.16.1.x  | Server GUI Domain Administration 1 |
 | [mgmt2](https://github.com/Brandon-Duffy/SYS-265/wiki/mgmt2-kitten) | 172.16.1.x  | Server GUI Domain Administration 2 |
 | [util](https://github.com/Brandon-Duffy/SYS-265/wiki/util-kitten)   | 172.16.1.x  | Centos 7 Application Service       |
-| [netd](https://media.discordapp.net/attachments/1088493977981964328/1093112755952832543/XLHTRzf047o_Nx5rfVQ9g-qsYHHLA0X4YnGY95AXACt3nLuRY_CTkZiARTN_thKDniOaUU1hTdTcThtBZNN2k4qkOVum3oylO36PiNTh8z9SW4Fz1vpP86DsbQcrC2A7N2iTBOtE4H8XBJP2CIPY8zrOApVKKXjubY9QTHFkSUS6CajLZif1H6ze6bbsAMAzpLIwrtQPatZmzsCT2uSnO.png)                             | nothing     | netdesignlmao                      |
