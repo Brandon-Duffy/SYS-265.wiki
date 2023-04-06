@@ -5,8 +5,8 @@
 | [dc2](https://github.com/Brandon-Duffy/SYS-265/wiki/dc2-kitten)     | 172.16.1.13  | Server Core Domain Controller 2  |
 | [dfs1](https://github.com/Brandon-Duffy/SYS-265/wiki/dfs1-kitten)   | 172.16.1.x   | Server Core File Server 1          |
 | [dfs2](https://github.com/Brandon-Duffy/SYS-265/wiki/dfs2-kitten)   | 172.16.1.x   | Server Core File Server 2          |
-| [dhcp1](https://github.com/Brandon-Duffy/SYS-265/wiki/dhcp1-kitten) | 172.16.1.x   | Centos 7 DHCP                      |
-| [dhcp2](https://github.com/Brandon-Duffy/SYS-265/wiki/dhcp2-kitten) | 172.16.1.x   | Centos 7 DHCP                      |
+| [dhcp1](https://github.com/Brandon-Duffy/SYS-265/wiki/dhcp1-kitten) | 172.16.1.10   | Centos 7 DHCP                      |
+| [dhcp2](https://github.com/Brandon-Duffy/SYS-265/wiki/dhcp2-kitten) | 172.16.1.11   | Centos 7 DHCP                      |
 | [wks1](https://github.com/Brandon-Duffy/SYS-265/wiki/w1-kitten)     | 172.16.1.100 | Centos 7 DHCP Services 1           |
 | [wks2](https://github.com/Brandon-Duffy/SYS-265/wiki/w2-kitten)     | 172.16.1.101 | Centos 7 DHCP Services 2           |
 | [mgmt1](https://github.com/Brandon-Duffy/SYS-265/wiki/mgmt1-kitten) | 172.16.1.14  | Server GUI Domain Administration 1 |
