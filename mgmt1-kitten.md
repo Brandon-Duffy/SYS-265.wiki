@@ -1,1 +1,1 @@
-sss
+installed DFS namespace and replication roles on Server Manager
