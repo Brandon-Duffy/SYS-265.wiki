@@ -1,4 +1,4 @@
-| Column 1                                                            | Column 2    | Column 3                           |
+| VM                                                            | IP Address    | Description                           |
 | --------                                                            | --------    | --------                           |
 | [fw1](https://github.com/Brandon-Duffy/SYS-265/wiki/fw-kitten)      | 172.16.1.2  | firewall                           |
 | [dc1](https://github.com/Brandon-Duffy/SYS-265/wiki/dc1-kitten)     | 172.16.1.12  | Server Core Domain Controller 1  |
