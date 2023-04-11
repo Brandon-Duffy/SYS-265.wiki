@@ -64,7 +64,27 @@ Do not revert to HTTP
 This is what should be shown after finishing assigning IPs, we are done with the console configuration portion now
 
 ### **Web Configuration**
-1. Head over to any windows workstation that has network connectivity
+1. Head over to any Windows workstation that has network connectivity
 
 Open up a browser and head to https://172.16.1.2 and bypass any certificate warning
+
+![image](https://user-images.githubusercontent.com/90532149/231265836-74e71478-1a05-4626-bb9c-4a178e9fd9de.png)
+
+Sign in using the same credentials that were used to sign into the console
+
+Complete the setup wizard and follow these steps as these are the only settings that the defaults are changed
+
+Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+
+System Wizard: General Information
+
+Hostname: fw-kitten
+
+Domain: kitten.local
+
+Primary DNS: 8.8.8.8
+
+System Wizard:  Configure WAN Interface
+
+RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
 
