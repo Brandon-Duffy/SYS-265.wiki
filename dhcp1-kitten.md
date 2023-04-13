@@ -2,9 +2,12 @@
 
 This entry describes how dhcp1-kitten was configured.
 
-## IP Address
+## Network Configuration
 
-172.16.1.10
+Address: 172.16.1.10/16
+
+Gateway: 172.16.1.2
+DNS: 172.16.1.2
 
 ## Installation and Configuration
 
