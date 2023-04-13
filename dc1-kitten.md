@@ -15,3 +15,9 @@ From there enter 1 to change the adapter options for only option shown
 ![image](https://user-images.githubusercontent.com/90532149/231521124-adf51cd3-db57-4ab1-93b6-8a6d4c33fe8f.png)
 
 4. Enter option 1 to set the addresses
+
+* DC1 IP - 172.16.1.12
+* Subnet - Default
+* Default Gateway - 172.16.1.2
+* DNS - 127.0.0.1
+* Alt DNS - 172.16.1.13
