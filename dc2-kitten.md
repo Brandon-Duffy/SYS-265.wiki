@@ -17,7 +17,9 @@ Once that's completed, promote the server to a domain controller in an existing 
 "Install-ADDSDomainController -InstallDns -Credential (Get-Credential kitten.local\Administrator) -DomainName kitten.local -SafeModeAdministratorPassword (ConvertTo-SecureString -AsPlainText <pw> -Force)
 
 ![image](https://user-images.githubusercontent.com/97912287/231808058-db6b4552-51f8-4a14-95be-0a18405e3d82.png)
+
 Accept with [Y] Yes to continue
+
 ![image](https://user-images.githubusercontent.com/97912287/231808093-7e9ff41b-fcac-4f9e-a107-bc4f40b25600.png)
 
 After restarting, run 'sconfig' and verify new DC is domain joined. 
