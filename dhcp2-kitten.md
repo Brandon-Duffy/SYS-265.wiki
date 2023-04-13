@@ -26,7 +26,7 @@ DNS: 172.16.1.2
 
 ```
 default-lease-time 604000;
-max-lease0time 604010;
+max-lease-time 604010;
 
 subnet 172.16.1.0 netmask 255.255.255.0 {
     option routers 162.16.1.2;
