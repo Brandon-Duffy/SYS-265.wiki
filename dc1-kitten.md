@@ -21,3 +21,10 @@ From there enter 1 to change the adapter options for only option shown
 * Default Gateway - 172.16.1.2
 * DNS - 127.0.0.1
 * Alt DNS - 172.16.1.13
+
+Invoke PShell 
+‘Install-WindowsFeature AD-Domain-Services -IncludeManagementTools’
+‘Install-ADDSForest -DomainName kitten.local’
+
+Hit Y when prompted to make these servers Domain Controllers. 
+
