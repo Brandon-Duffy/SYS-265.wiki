@@ -20,7 +20,7 @@ This entry describes how dhcp1-kitten was configured.
 
 3. Create a new configuration file with the following content:
 
-   ```
+```
 default-lease-time 604000;
 max-lease0time 604010;
 
@@ -31,7 +31,7 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
     option domain-name-servers 172.16.1.2;
     range 172.16.1.100 172.16.1.150;
 }
-   ```
+```
 
 4. Enable and start the DHCP server:
    ```
