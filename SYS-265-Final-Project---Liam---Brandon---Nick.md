@@ -22,6 +22,18 @@
 
 [RTVM](https://github.com/Brandon-Duffy/SYS-265/wiki/rvtm-kitten)
 
+# **Service Configurations**
+
+* [Service Configurations](https://github.com/Brandon-Duffy/SYS-265/wiki/Service-Configurations)
+  * [DNS]()
+  * [Active Directory]()
+  * [DFS]()
+  * [DHCP]()
+  * [Server Management]()
+  * [Docker]()
+  * [Ansible]()
+  * [Group Policy]()
+
 # **Test Videos**
 
 [Milestone 1](https://drive.google.com/file/d/1uJ2SbucCY3_0U8NEUWKMCKK1bwPfqN-y/view?usp=share_link)
