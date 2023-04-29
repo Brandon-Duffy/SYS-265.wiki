@@ -19,5 +19,6 @@ Make sure to install the following services onto mgmt1 for remote mangagement:
 
 ![image](https://user-images.githubusercontent.com/90532149/235319072-3df38bfa-7a64-4ae2-8fb0-b48f52e7d61a.png)
 
+Repeat this until you have added all of the servers that you will be managing
 
 
