@@ -37,8 +37,6 @@ Run the following commands for the ssh default shell to be powershell
 
 `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
 
-
-
 # Creating the inventory.txt file
 On mgmt2, create a new directory in deployers home directory called with `mkdir -p ansible/roles` and change over to it with `cd ansible`
 
@@ -62,7 +60,15 @@ After the playbook is done installing docker to util, head over to util and run 
 ![image](https://user-images.githubusercontent.com/90532149/235327249-f22c13cf-476f-40c2-b2cd-84819890e006.png)
 
 # Installing an `apt` package
+This is going to be installed to the docker vm and the package is zabbix-agent. Install the role with `ansible-galaxy install dj-wasabi.zabbix-agent`
 
+Then create the `.yml` or `.yaml` file to install the package as following
+
+![image](https://user-images.githubusercontent.com/90532149/235327376-fc9672d4-5cc3-4991-9f28-01d31a203691.png)
+
+Run the playbook with `ansible-playbook -i inventory.txt /roles/nameoffile.ym`
+
+After the playbook is done installing, head over to docker and check the installation with `apt 
 
 # Installing a `yum` package
 
