@@ -1,1 +1,8 @@
-s
+  * [DNS]()
+  * [Active Directory]()
+  * [DFS]()
+  * [DHCP]()
+  * [Server Management]()
+  * [Docker]()
+  * [Ansible]()
+  * [Group Policy]()
