@@ -10,6 +10,17 @@ Gateway: 172.16.1.2
 
 DNS: 172.16.1.2
 
+Use `nmtui` to configure the static IP address, gateway, and DNS settings:
+   ```
+   nmtui
+   ```
+   Set the following values:
+   - IP address: 172.16.1.15/24
+   - Gateway: 172.16.1.2
+   - DNS: 172.16.1.12, 172.16.1.13
+   - Domain: kitten.local
+
+
 ## Installation and Configuration
 
 1. Install the DHCP server package:
