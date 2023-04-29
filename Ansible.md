@@ -51,9 +51,15 @@ And don't forget the windows vars!
 # Deploying an application to util
 First install the docker role with `ansible-galaxy install geerlingguy.docker -p roles/`
 
+Then create a `.yml` or `.yaml` playbook file to install the role as such
 
+![image](https://user-images.githubusercontent.com/90532149/235327190-8a5d0ae5-92c9-4c4b-b167-c4f5a37b7703.png)
 
-This is the playbook that was created to install docker to util
+Run the playbook with `ansible-playbook -i inventory.txt /roles/nameoffile.yml`
+
+After the playbook is done installing docker to util, head over to util and run `yum info docker` to verify the installation
+
+![image](https://user-images.githubusercontent.com/90532149/235327249-f22c13cf-476f-40c2-b2cd-84819890e006.png)
 
 # Installing an `apt` package
 
