@@ -86,6 +86,35 @@ After the playbook has finished, go over to util and run `yum info nagios` to ve
 ![image](https://user-images.githubusercontent.com/90532149/235328001-7c8e9186-4be3-433c-8457-6919a43197ad.png)
 
 # Adding a new Linux local user can be an SSH user or one with a password
+This will be done to create a new user with a password on util
 
+Create a `.yml` or `.yaml` file as such
+
+![image](https://user-images.githubusercontent.com/90532149/235328130-591dc9fb-9fdc-4862-aa21-4eb8e95aa9f6.png)
+
+Run the playbook file with `ansible-playbook -i inventory.txt nameoffile.yml`
+
+Then verify that the new user was created by signing into the user on util
+
+![image](https://user-images.githubusercontent.com/90532149/235328222-0579b496-61d1-47af-92b9-e2ca46de9b11.png)
 
 # Adding a new Windows domain user
+This playbook will be run onto mgmt1 to create the new domain user
+
+In order for the playbook to work, you must install an ansible module for windows domain management with `ansible-collection install community.windows`
+
+Then create the `.yml` or `.yaml` file as following
+
+![image](https://user-images.githubusercontent.com/90532149/235328282-02098b40-71cd-4ed5-b847-231e53ebc19a.png)
+
+Then run the playbook file with `ansible-playbook -i inventory.txt nameoffile.yml --ask-pass`
+
+After the playbook is done running, head over to mgmt1 to verify the installation by opening `Server Manager` and opening up `Active Directory Users and Computers`
+
+Then open the `Users` section and find the new domain user that has been created
+
+![image](https://user-images.githubusercontent.com/90532149/235328380-6368b379-5da0-4bf1-950d-09a34fa50055.png)
+
+![image](https://user-images.githubusercontent.com/90532149/235328391-5929058c-aad9-4b01-b465-06a30a082ac7.png)
+
+
