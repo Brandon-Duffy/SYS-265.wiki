@@ -1,1 +1,67 @@
-sss
+First step is installing the ansible package to MGMT02. To do so enter the command:
+
+`sudo apt install ansible sshpass python3-paramiko`
+
+# Setting up SSH
+
+Create a user named deployer on all nodes that will be controlled with the same password
+
+Next is to edit the sudoers file on linux nodes. Enter the command "sudo vi /etc/sudoers" and add this line under root:
+
+deployer ALL=(ALL:ALL) ALL
+
+For passwordless ssh, enter:
+
+ssh-keygen -t rsa
+
+For the linux VMs, use `ssh-copy-id` as follows to copy the public key over 
+
+![image](https://user-images.githubusercontent.com/90532149/235325947-b8832100-2d9c-4236-9442-3f955781afba.png)
+
+For windows vms, create the ".ssh" directory and copy the public key to that
+
+After doing all of those you should be able to ssh into everything without a password, but don't forget to run `ssh-add -t 14400` occasionally
+
+# Setting up mgmt1 
+Run these commands to set up OpenSSH Server on mgmt1
+
+`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+
+`Start-Service sshd`
+
+`Set-Service -Name sshd -StartupType 'Automatic'`
+
+Run the following commands for the ssh default shell to be powershell
+
+`Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+
+`New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+
+
+# Creating the inventory.txt file
+On mgmt2, create a new directory in deployers home directory called with `mkdir -p ansible/roles` and change over to it with `cd ansible`
+
+Next create a file called `inventory.txt` and add the names or IP of each node you will be managing as such. Make sure to section them with [_name_]
+
+![image](https://user-images.githubusercontent.com/90532149/235326897-3625a81e-618c-42ee-a5f7-7562283eecb8.png)
+
+And don't forget the windows vars!
+
+# Deploying an application to util
+First install the docker role with `ansible-galaxy install geerlingguy.docker -p roles/`
+
+
+
+This is the playbook that was created to install docker to util
+
+# Installing an `apt` package
+
+
+# Installing a `yum` package
+
+
+# Adding a new Linux local user can be an SSH user or one with a password
+
+
+# Adding a new Windows domain user
