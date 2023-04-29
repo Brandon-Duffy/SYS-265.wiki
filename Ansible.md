@@ -68,10 +68,22 @@ Then create the `.yml` or `.yaml` file to install the package as following
 
 Run the playbook with `ansible-playbook -i inventory.txt /roles/nameoffile.ym`
 
-After the playbook is done installing, head over to docker and check the installation with `apt 
+After the playbook is done installing, head over to docker and check the installation with `apt list zabbix-agent`
+
+![image](https://user-images.githubusercontent.com/90532149/235327863-2652f414-9d29-45cc-976a-c0e6daed47ea.png)
 
 # Installing a `yum` package
+The package for nagios will be installed to util. First install the role with `ansible-galaxy install networklore.nagios`
 
+Then create the `.yml` or `.yaml` file to install the package as so
+
+![image](https://user-images.githubusercontent.com/90532149/235327956-ee6e0490-7f0e-482e-a044-1ce54eae80d6.png)
+
+Run the playbook with `ansible-galaxy -i inventory.txt /roles/nameoffile.yml`
+
+After the playbook has finished, go over to util and run `yum info nagios` to verify the installation
+
+![image](https://user-images.githubusercontent.com/90532149/235328001-7c8e9186-4be3-433c-8457-6919a43197ad.png)
 
 # Adding a new Linux local user can be an SSH user or one with a password
 
