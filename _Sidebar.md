@@ -1,5 +1,5 @@
 ### [Home Page](https://github.com/Brandon-Duffy/SYS-265/wiki/SYS-265-Final-Project---Liam---Brandon---Nick)
-* ###   [Network Configurations]( )
+* ###   [Network Configurations](https://github.com/Brandon-Duffy/SYS-265/wiki/Network-Configurations)
   * [fw1](https://github.com/Brandon-Duffy/SYS-265/wiki/fw-kitten)
   * [dc1](https://github.com/Brandon-Duffy/SYS-265/wiki/dc1-kitten)
   * [dc2](https://github.com/Brandon-Duffy/SYS-265/wiki/dc2-kitten)
