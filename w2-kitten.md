@@ -2,7 +2,7 @@ This is the configuration for w2 for group 3
 
 IP - Initially is 172.16.1.101 but then given one in the .100 - .150 range through DHCP later
 
-Hostname - w1-kitten
+Hostname - w2-kitten
 
 ### Network Configuration
 
