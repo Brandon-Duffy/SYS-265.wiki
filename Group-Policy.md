@@ -11,9 +11,9 @@
 
 ![Screenshot of OU saying workstations](https://b.catgirlsare.sexy/X45I_AojuWCy.png)
 
-### 2. Move `wks1` and `wks2` to the new OU
+### 2. Move `W1-kitten` and `W2-kitten` to the new OU
 
-1. In **Active Directory Users and Computers**, locate `wks1` and `wks2` in the Computers container.
+1. In **Active Directory Users and Computers**, locate `W1-kitten` and `W2-kitten` in the Computers container.
 2. Right-click on each computer, select **Move**, and then choose the `Workstations` OU.
 
 ![](https://b.catgirlsare.sexy/3UUViZ-kHcq-.png)
@@ -52,7 +52,7 @@
 2. In **Group Policy Management**, right-click on the `Workstations` OU and select **Group Policy Update**.
 3. Click **Yes** to confirm the update.
 
-Now, `wks1` and `wks2` are able to use Remote Desktop to connect to each other.
+Now, `W1-kitten` and `W2-kitten` are able to use Remote Desktop to connect to each other.
 
 # Apply a Corporate Wallpaper using Security Groups
 
